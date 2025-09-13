@@ -1,0 +1,141 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+}
+.intro{
+    padding-left: 40px;
+    padding-right: 60px;
+    padding-top: 40px;
+}
+.photo.top{
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    float: left;
+}
+
+img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    margin-right: 40px;
+}
+.about-me{
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+}
+.about-me h2,p{
+    padding: 15px;
+}
+.logo.top{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+}
+#My-work{
+    padding: 30px;
+    padding-bottom: 0px;
+    flex-basis: 100%;
+}
+.work {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,230px);
+  gap: 50px;
+  justify-content: center;
+  max-width: 850px;
+}
+
+.project {
+    box-shadow:0px 4px 16px rgba(0, 0, 0, 0.2);
+    padding: 0px;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+}
+.project .screenshot{
+    flex:0 0 45%;
+    width: 100%;
+    display: flex;
+    text-align: center;
+}
+.project p{
+    flex:0 0 22%;
+    font-size: 12px;
+}
+.project h3{
+    flex:0 0 10%;
+    padding-top: 10px;
+}
+.project h3{
+    font-size: 18px;
+}
+.red{
+    background-color:rgba(170, 42, 42, 0.726);
+}
+.violet{
+    background-color:rgba(238, 56, 238, 0.616);
+}
+.green{
+    background-color:rgba(39, 141, 39, 0.63);
+}
+.pink{
+    background-color:pink;
+}
+.orange{
+    background-color:rgb(238, 188, 23);
+}
+.blue{
+    background-color:rgb(106, 137, 241);
+}
+.screenshot h2{
+    font-size: 27px;
+    color: white;
+}
+.project h3{
+    margin: 0px;
+    margin-top: 10px;
+    padding-left:10px;
+    height: 10px;
+}
+.project p{
+    margin: 0px;
+    padding: 0px;
+    padding-left:10px;
+}
+.contact-me{
+    background-color: rgba(60, 18, 247, 0.774);
+    color: white;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.contact{
+    padding: 30px 20px;
+}
+.contact p{
+    padding:0px;
+    padding-left: 30px;
+}
+#contact-head{
+    padding-left: 30px;
+    margin-top:0px;
+}
+.logo.bottom{
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-top:15px
+}
+
+.photo.bottom{
+    width: 300px;
+    height: 300px;
+    padding-top:20px;
+    padding-right: 40px;
+}
